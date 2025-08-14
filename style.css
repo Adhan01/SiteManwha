@@ -1,0 +1,134 @@
+body{ 
+  background-color: #003366;
+}
+nav{
+  display:flex;
+  text-decoration: none;
+  list-style: none;
+  gap: 20px;
+  background-color: black;
+  border-radius: 3px;
+  padding: 5px;
+  margin: 5px;
+}
+nav li a{
+ color: white;
+}
+h1{ 
+  font-family: Comic Sans MS;
+}
+h2 {
+  text-align: center;
+}
+.Template{
+  border: 2px solid ;
+  border-color: #9da6b8;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.Mangalivre {
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  
+}
+.Imagens{ 
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+}
+.Imagens02{
+  
+    width: 125px;
+    height: 125px;
+  border-radius: 10px;
+}
+.ordemmaislidos{
+  display:flex;
+  display: inline-block;
+    padding: 1px;
+    margin: 1px;
+}
+.emordem {
+  display: flex;
+    display: inline-block;
+    padding: 20px;
+    margin: 1px;
+    background-color: black;
+    border-radius:10px;
+  }
+
+.categorias{
+width: 150px;
+border-radius: 10px;
+}
+
+.pae {
+  display: flex;
+  flex-direction: row;
+  overflow-x: scroll;
+  
+}
+
+@media (max_width: 600px){
+  nav{
+  display:flex;
+  text-decoration: none;
+  list-style: none;
+  gap: 10px;
+  background-color: black;
+  border-radius: 1px;
+  padding: 2px;
+  margin: 2px;
+}
+
+.Template{
+  border: 2px solid ;
+  border-color: #9da6b8;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.Mangalivre {
+  width: 50px;
+  height: 50px;
+  border-radius: 5px;
+  
+}
+.Imagens{ 
+  width: 70px;
+  height: 70px;
+  border-radius: 5px;
+}
+.Imagens02{
+    width: 60px;
+    height: 60px;
+  border-radius: 5px;
+}
+.ordemmaislidos{
+  display: inline-block;
+    padding: 1px;
+    margin: 1px;
+}
+.emordem {
+    display: inline-block;
+    padding: 10px;
+    margin: 1px;
+    background-color: black;
+    border-radius:5px;
+  }
+
+.categorias{
+width: 70px;
+border-radius: 10px;
+}
+
+.pae {
+  display: flex;
+  flex-direction: row;
+  overflow-x: scroll;
+  
+}
+
+}
+
